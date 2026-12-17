@@ -20,7 +20,7 @@ Cloud hosting using AWS
 Docker deployment
 Backend integration
 Live Demo
-AWS S3 Hosted Website: http://saku-cloud-food-website-2026.s3-website.ap-south-1.amazonaws.com
+AWS S3 Hosted Website: http://shravni-cloud-food-website-2026.s3-website.ap-south-1.amazonaws.com
 
 Cloud Deployment
 This project is deployed using AWS S3 Static Website Hosting.
